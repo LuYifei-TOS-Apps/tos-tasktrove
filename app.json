@@ -1,7 +1,7 @@
 {
   "id": "tasktrove",
-  "recipe": "tasktrove-v1",
-  "version": "0.12.4.1",
+  "recipe": "tasktrove-v2",
+  "version": "0.12.4.2",
   "publisher": "Lu Yifei",
   "help": "https://github.com/LuYifei-TOS-Apps/tos-tasktrove#readme",
   "official": "https://github.com/dohsimpson/TaskTrove",
@@ -13,21 +13,21 @@
       "auth": "dohsimpson and contributors",
       "descript": "Organize tasks, projects, labels and recurring reminders on a self-hosted NAS.",
       "important": "Use port 19157 on a trusted network. Set up a password on your first visit.",
-      "release_note": "Initial TOS package for TaskTrove 0.12.4."
+      "release_note": "Initialize application data without root privileges."
     },
     "zh-cn": {
       "name": "TaskTrove",
       "auth": "dohsimpson 及贡献者",
       "descript": "在 NAS 上管理任务、项目、标签和重复提醒。",
       "important": "请在可信网络使用 19157 端口。首次访问时设置密码。",
-      "release_note": "TaskTrove 0.12.4 的首个 TOS 安装包。"
+      "release_note": "以非 root 身份初始化应用数据。"
     },
     "zh-hk": {
       "name": "TaskTrove",
       "auth": "dohsimpson 及貢獻者",
       "descript": "在 NAS 上管理工作、專案、標籤和重複提醒。",
       "important": "請在可信網絡使用 19157 連接埠。首次存取時設定密碼。",
-      "release_note": "TaskTrove 0.12.4 的首個 TOS 安裝套件。"
+      "release_note": "以非 root 身份初始化應用資料。"
     }
   }
 }
